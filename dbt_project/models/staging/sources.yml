@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Bronze raw tables loaded from Parquet files and streaming events."
+    tables:
+      - name: products
+        description: "Raw crawled product catalog from books.toscrape.com or offline seed."
+      - name: customers
+        description: "Raw customer records with intentional formatting noise and duplicates."
+      - name: orders
+        description: "Raw order headers with duplicate ingestion records."
+      - name: order_items
+        description: "Raw order line items."
+      - name: payments
+        description: "Raw payment transactions."
+      - name: stream_events
+        description: "Real-time / micro-batch streaming order & clickstream events."

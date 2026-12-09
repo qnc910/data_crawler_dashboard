@@ -1,0 +1,23 @@
+# Core Ingestion & Data Processing
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.1.0
+pyarrow>=14.0.0
+pydantic>=2.5.0
+faker>=22.0.0
+
+# Warehouse & Transformation
+duckdb>=1.1.0
+dbt-core>=1.8.0,<1.10.0
+dbt-duckdb>=1.8.0
+
+# Dashboard & Visualization
+streamlit>=1.36.0
+plotly>=5.20.0
+
+# Optional Streaming (Kafka-compatible)
+kafka-python-ng>=2.2.2
+
+# Testing & CLI UX
+pytest>=8.0.0,<9.0.0
+rich>=13.7.0

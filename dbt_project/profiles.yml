@@ -1,0 +1,8 @@
+ecommerce_de:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DBT_DUCKDB_PATH', '../data/warehouse/ecommerce.duckdb') }}"
+      threads: 4
+      schema: main
